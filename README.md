@@ -1,39 +1,30 @@
-# TaskFlow – To-Do List Web Application
+# TaskFlow – To-Do List Application
 
 ## Project Description
-TaskFlow is a simple and user-friendly To-Do List web application that helps users manage their daily tasks efficiently. Users can create, view, update, delete, and track their tasks.
+TaskFlow is a simple task management web application that helps users organize their daily activities. Users can create, view, update and delete tasks easily.
 
 ## Technologies Used
 - React
 - JavaScript
-- Supabase
-- HTML
 - CSS
+- Supabase
+- Google AI Studio
 
 ## Features
-- User Registration and Login
-- Create New Tasks
-- View All Tasks
-- Update Existing Tasks
-- Delete Tasks
-- Mark Tasks as Completed
-- Dashboard with Total, Pending, and Completed Task Statistics
-
-## CRUD Operations
-- **Create:** Add new tasks.
-- **Read:** View saved tasks.
-- **Update:** Edit tasks and change their status.
-- **Delete:** Remove unwanted tasks.
+- User registration and login
+- Add new tasks
+- View all tasks
+- Update existing tasks
+- Delete tasks
+- Mark tasks as completed
+- Task status dashboard
 
 ## Execution Instructions
-1. Clone the repository:
-   `git clone https://github.com/Poornima8147/Task_Flow.git`
-2. Open the project folder.
+1. Clone the repository.
+2. Open the project folder in VS Code.
 3. Install dependencies:
    `npm install`
-4. Configure the required Supabase environment variables.
+4. Configure the Supabase credentials in the project.
 5. Start the application:
    `npm run dev`
-
-## Project Developed Using
-Google AI Studio and Supabase.
+6. Open the local URL displayed in the terminal.
