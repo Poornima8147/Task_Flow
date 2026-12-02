@@ -28,3 +28,5 @@ TaskFlow is a simple task management web application that helps users organize t
 5. Start the application:
    `npm run dev`
 6. Open the local URL displayed in the terminal.
+## Latest Update
+TaskFlow now includes Git feature branch workflow demonstration.
